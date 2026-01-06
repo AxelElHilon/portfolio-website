@@ -6,7 +6,7 @@ Este sitio reúne proyectos, casos de estudio y ejercicios donde aplico investig
 
 ---
 
-## 🧠 Enfoque
+## Enfoque
 
 - UX Research
 - Arquitectura de la información
@@ -17,7 +17,7 @@ Este sitio reúne proyectos, casos de estudio y ejercicios donde aplico investig
 
 ---
 
-## 🗂️ Contenido
+## Contenido
 
 - Casos de estudio UX/UI
 - Proyectos académicos y personales
@@ -27,7 +27,7 @@ Este sitio reúne proyectos, casos de estudio y ejercicios donde aplico investig
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## Tecnologías y herramientas
 
 - Figma
 - HTML / CSS
@@ -37,20 +37,19 @@ Este sitio reúne proyectos, casos de estudio y ejercicios donde aplico investig
 
 ---
 
-## 🌐 Demo
+## Demo
 
-👉 [Ver portfolio online](https://axel.github.io)  
-_(reemplazá la URL si usás dominio propio)_
+👉 [Ver portfolio online](https://axel.github.io)
 
 ---
 
-## 📌 Estado
+## Estado
 
 En evolución constante. El portfolio se actualiza a medida que se agregan nuevos proyectos y aprendizajes.
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 - LinkedIn: _(agregar link)_
 - Behance: _(agregar link)_
