@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consorcia - Simplificamos el pago de expensas</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="project.css" />
+    <link rel="stylesheet" href="../animations.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#home" class="navbar__logo">
+        <img src="../assets/logo.png" alt="Axel - UX/UI Designer" />
+      </a>
+
+      <ul class="navbar__links">
+        <li><a href="../index.html">inicio</a></li>
+        <li><a href="#projects">proyectos</a></li>
+        <li><a href="#experience">experiencia</a></li>
+      </ul>
+    </nav>
+
+    <section class="project-intro reveal">
+      <div class="project-intro__text-content">
+        <h2 class="project-intro__title">
+          Consorcia - Simplificamos el pago de expensas
+        </h2>
+        <p class="project-intro__subtitle">
+          Entender el escenario y los puntos de fricción fue clave para definir
+          una solución centrada en el usuario.
+        </p>
+      </div>
+      <img src="../assets/mockup-2.png" alt="" />
+    </section>
+
+    <section class="project-section reveal">
+      <h2>Contexto</h2>
+      <p>
+        El pago de expensas es una tarea recurrente para quienes viven en
+        edificios residenciales, pero suele estar atravesada por falta de
+        claridad, información fragmentada y procesos poco intuitivos. Las
+        plataformas existentes no detallan el gasto del consorcio y tiene poca
+        claridad.
+      </p>
+    </section>
+
+    <section class="project-section reveal">
+      <h2>Problema</h2>
+      <p>
+        Los usuarios no logran entender con claridad qué están pagando, cuándo
+        vence el pago ni si la transacción fue procesada correctamente. Esta
+        falta de transparencia genera desconfianza, frustración y errores en una
+        tarea que debería ser simple y predecible.
+      </p>
+    </section>
+
+    <section class="project-section reveal">
+      <h2>Usuario</h2>
+
+      <p>
+        Residentes de edificios en entornos urbanos que deben pagar expensas de
+        forma mensual y necesitan comprender con claridad los montos,
+        vencimientos y estados de pago.
+      </p>
+
+      <ul class="list">
+        <li>Personas entre 25 y 60 años</li>
+        <li>Bajo a medio conocimiento tecnológico</li>
+        <li>Uso frecuente del celular para tareas administrativas</li>
+        <li>Necesidad de información clara y confiable</li>
+      </ul>
+    </section>
+    <section class="project-section reveal">
+      <h2>Task Flow</h2>
+      <p>
+        Para entender cómo los usuarios completan las tareas más importantes, se
+        definieron los flujos críticos de la plataforma.
+      </p>
+
+      <div class="flows-grid">
+        <div class="flow">
+          <img
+            src="../assets/flows/flow-payments.png"
+            alt="Flujo de Pago de Expensas"
+          />
+          <p class="flow__caption">Flujo 1: Pago de expensas</p>
+        </div>
+
+        <div class="flow">
+          <img
+            src="../assets/flows/flow-union.png"
+            alt="Flujo de Union a Consorcio"
+          />
+          <p class="flow__caption">Flujo 2: Unión a consorcio</p>
+        </div>
+        <div class="flow">
+          <img
+            src="../assets/flows/flow-details.png"
+            alt="Flujo de detalle de expensas"
+          />
+          <p class="flow__caption">Flujo 2: Detalle de Expensas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIREFRAMES -->
+
+    <section class="project-section project-section--light reveal">
+      <h2>Wireframes</h2>
+      <p>
+        Se diseñaron wireframes de baja fidelidad para validar la estructura de
+        las pantallas y la jerarquía de la información antes de pasar a UI.
+      </p>
+
+      <div class="wireframes-grid">
+        <!-- WIREFRAMES 1 -->
+        <div class="wireframe">
+          <img
+            src="../assets/wireframes/estado.png"
+            alt="Wireframe pantalla principal"
+          />
+          <img
+            src="../assets/wireframes/confirmación.png"
+            alt="Wireframe pantalla principal"
+          />
+          <img
+            src="../assets/wireframes/procesando-pago.png"
+            alt="Wireframe pantalla principal"
+          />
+          <img
+            src="../assets/wireframes/success.png"
+            alt="Wireframe pantalla principal"
+          />
+          <img
+            src="../assets/wireframes/expensas-pagadas.png"
+            alt="Wireframe pantalla principal"
+          />
+        </div>
+        <p class="wireframe__caption">Pago de expensas</p>
+        <!-- WIREFRAMES 2 -->
+        <div class="wireframe">
+          <img
+            src="../assets/wireframes/entrada.png"
+            alt="Wireframe union de consorcio"
+          />
+          <img
+            src="../assets/wireframes/metodo.png"
+            alt="Wireframe union de consorcio"
+          />
+          <img
+            src="../assets/wireframes/codigo.png"
+            alt="Wireframe union de consorcio"
+          />
+          <img
+            src="../assets/wireframes/confirmacion-codigo.png"
+            alt="Wireframe union de consorcio"
+          />
+          <img
+            src="../assets/wireframes/union-success.png"
+            alt="Wireframe union de consorcio"
+          />
+        </div>
+        <p class="wireframe__caption">Unión a consorcio</p>
+        <!-- WIREFRAMES 3 -->
+        <div class="wireframe">
+          <img
+            src="../assets/wireframes/estado-expensas.png"
+            alt="Wireframe detalle de expensas"
+          />
+          <img
+            src="../assets/wireframes/confirmación-de-expensas.png"
+            alt="Wireframe detalle de expensas"
+          />
+          <img
+            src="../assets/wireframes/detalle-de-expensas.png"
+            alt="Wireframe detalle de expensas"
+          />
+          <img
+            src="../assets/wireframes/detalle-completo.png"
+            alt="Wireframe detalle de expensas"
+          />
+        </div>
+        <p class="wireframe__caption">Detalle de Expensas</p>
+      </div>
+    </section>
+    <section class="project-section reveal">
+      <h2>UI Final</h2>
+      <p>
+        Tras validar los wireframes y los flujos clave, se desarrolló la
+        interfaz final con enfoque en claridad, consistencia visual y
+        experiencia de usuario intuitiva.
+      </p>
+      <!-- UI FINAL 1 -->
+      <div class="ui-grid">
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/estado-expensas.png"
+            alt="Dashboard de expensas"
+          />
+          <p class="ui-screen__caption">Estado de expensas</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/confirmación.png"
+            alt="Estado de expensas"
+          />
+          <p class="ui-screen__caption">Confirmación de pago</p>
+        </div>
+
+        <div class="ui-screen">
+          <img src="../assets/ui-final/procesando.png" alt="Procesando" />
+          <p class="ui-screen__caption">Procesando</p>
+        </div>
+
+        <div class="ui-screen">
+          <img src="../assets/ui-final/success.png" alt="Pago exitoso" />
+          <p class="ui-screen__caption">Pago exitoso</p>
+        </div>
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/expensas-pagadas.png"
+            alt="Pago exitoso"
+          />
+          <p class="ui-screen__caption">Pago exitoso</p>
+        </div>
+      </div>
+      <!-- UI FINAL 2 -->
+      <div class="ui-grid">
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/punto-de-entrada.png"
+            alt="Punto de entrada"
+          />
+          <p class="ui-screen__caption">Punto de entrada</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/metodo-de-union.png"
+            alt="Metodo de Union"
+          />
+          <p class="ui-screen__caption">Metodo de Unión</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/ingreso-de-codigo.png"
+            alt="Ingreso de Codigo"
+          />
+          <p class="ui-screen__caption">Ingreso de Código</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/confirmacion-de-consorcio.png"
+            alt="Confirmación de consorcio"
+          />
+          <p class="ui-screen__caption">Confirmación de consorcio</p>
+        </div>
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/resultado-de-union.png"
+            alt="Resultado de Unión"
+          />
+          <p class="ui-screen__caption">Resultado de Unión</p>
+        </div>
+      </div>
+      <!-- UI FINAL 3 -->
+      <div class="ui-grid">
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/estado-expensas.png"
+            alt="Punto de entrada"
+          />
+          <p class="ui-screen__caption">Estado de expensas</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/confirmación.png"
+            alt="Metodo de Union"
+          />
+          <p class="ui-screen__caption">Ver detalle</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/detalle-general.png"
+            alt="Ingreso de Codigo"
+          />
+          <p class="ui-screen__caption">Detalle general</p>
+        </div>
+
+        <div class="ui-screen">
+          <img
+            src="../assets/ui-final/detalle-completo.png"
+            alt="Confirmación de consorcio"
+          />
+          <p class="ui-screen__caption">Detalle completo</p>
+        </div>
+      </div>
+    </section>
+    <section class="project-section project-section--light reveal">
+      <h2>Decisiones UX</h2>
+      <p>
+        Cada decisión de diseño se tomó con base en la investigación y los
+        insights de los usuarios para mejorar la claridad, reducir la fricción y
+        generar confianza en la plataforma.
+      </p>
+
+      <ul class="list">
+        <li>
+          Jerarquía visual clara para identificar rápidamente montos y fechas.
+        </li>
+        <li>Flujos de pago simplificados y predecibles.</li>
+        <li>Mensajes de confirmación.</li>
+        <li>
+          Tipografía legible y consistencia de colores para facilitar lectura.
+        </li>
+      </ul>
+    </section>
+    <section class="project-section">
+      <h2>Qué validaría / Mejoraría</h2>
+      <p>
+        Tras la primera iteración y pruebas con usuarios, se identificaron
+        oportunidades de mejora que se tendrían en cuenta en próximas versiones
+        del proyecto.
+      </p>
+
+      <ul class="list">
+        <li>Anticipar errores posibles.</li>
+        <li>
+          Mejorar el flujo de pago para usuarios con poca experiencia
+          tecnológica.
+        </li>
+        <li>Mejorar y optimizar el detalle de expensas.</li>
+        <li>
+          Testear diferentes niveles de detalle en los estados de pago para
+          mayor claridad.
+        </li>
+        <li>
+          Explorar microinteracciones que refuercen la confianza en cada acción
+          realizada.
+        </li>
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <img src="../assets/logo.png" alt="Logo" class="footer__logo" />
+        <ul class="footer__socials">
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Behance</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <div class="shadow"></div>
+    <script src="../scroll-animate.js"></script>
+  </body>
+</html>
