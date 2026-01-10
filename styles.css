@@ -236,10 +236,3 @@ body {
 .footer__socials a:hover {
   color: #000;
 }
-
-.shadow {
-  width: 100%;
-  background-color: var(--black-700);
-  height: 2rem;
-  filter: blur(3rem);
-}

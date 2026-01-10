@@ -22,7 +22,7 @@
       </ul>
     </nav>
 
-    <section class="container hero-project2" id="hero">
+    <section class="container hero-project2 reveal" id="hero">
       <div class="hero__content">
         <h1>Krypto</h1>
         <p class="paragraph">
@@ -48,14 +48,14 @@
     </section>
 
     <section class="container description-section" id="overview">
-      <div class="col-1">
+      <div class="container reveal reveal--left">
         <h2 class="title-section">Descripción del proyecto</h2>
 
         <div class="overview__media">
           <img src="../assets/ipad-mockup.png" alt="Mockup ipad" />
         </div>
       </div>
-      <div class="col-2">
+      <div class="container reveal reveal--right">
         <p class="paragraph">
           Krypto es un proyecto académico basado en un video de YouTube donde se
           realizaba una práctica de diseño en Figma y su posterior
@@ -75,7 +75,7 @@
 
     <!-- Process -->
     <section class="container" id="process">
-      <div class="image__process">
+      <div class="image__process reveal reveal--left">
         <div class="process__image">
           <img
             src="../assets/process-project.png"
@@ -83,7 +83,7 @@
           />
         </div>
       </div>
-      <div class="items__process">
+      <div class="items__process reveal reveal--right">
         <h2 class="title-section">Proceso</h2>
         <ol class="list-items">
           <li>Análisis del diseño original en Figma</li>
@@ -94,7 +94,7 @@
       </div>
     </section>
     <!-- Tech -->
-    <section class="container" id="tech">
+    <section class="container reveal reveal--scale" id="tech">
       <h2 class="title-section">Tecnologías utilizadas</h2>
       <ul class="list-items">
         <li>HTML5 semántico</li>
@@ -105,7 +105,7 @@
     </section>
 
     <!-- Result -->
-    <section class="container" id="result">
+    <section class="container reveal reveal--scale" id="result">
       <h2 class="title-section">Resultado</h2>
       <p class="paragraph">
         El resultado es una landing page funcional desarrollada completamente
@@ -142,5 +142,6 @@
         </ul>
       </div>
     </footer>
+    <script src="../scroll-animate.js"></script>
   </body>
 </html>
