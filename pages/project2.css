@@ -142,3 +142,30 @@ html {
     grid-row: 2;
   }
 }
+
+.cta-project {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #6c63ff; /* acento moderno */
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(108, 99, 255, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.cta-project:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(108, 99, 255, 0.45);
+  background-color: #5a52e0;
+}
+
+.cta-project:active {
+  transform: translateY(0);
+}

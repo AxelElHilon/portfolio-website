@@ -109,3 +109,30 @@
   text-align: center;
   color: #666;
 }
+
+.prototype-button-ios {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #007aff; /* iOS blue */
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 122, 255, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease,
+    box-shadow 0.15s ease;
+  margin-top: 2.4rem;
+}
+
+.prototype-button-ios:hover {
+  background-color: #0066d6;
+  box-shadow: 0 12px 28px rgba(0, 122, 255, 0.35);
+}
+
+.prototype-button-ios:active {
+  transform: scale(0.97);
+  background-color: #005bb5;
+}
