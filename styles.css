@@ -119,6 +119,7 @@ body {
 
 .hero__meta {
   font-size: var(--fs-xl);
+  color: var(--black-400);
 }
 
 /* PROJECTS */
